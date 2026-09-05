@@ -32,14 +32,44 @@
             }
         }
     ],
+    "dateCreated": "2022-02-17",
     "dateReleased": "2022-02-17",
     "codeRepository": "https://github.com/Amey-Thakur/MATH-SPRINT-GAME",
+    "isPartOf": "https://github.com/Amey-Thakur/COMPUTER-ENGINEERING",
     "developmentStatus": "complete",
     "applicationCategory": "Educational Game",
     "keywords": [
         "Math Game",
         "Sprint",
         "Arithmetic",
-        "Terna Engineering College"
-    ]
+        "Terna Engineering College",
+        "Computer Engineering",
+        "Computer Science",
+        "CSS",
+        "Educational Game",
+        "Engineering",
+        "Game",
+        "HMI",
+        "HTML",
+        "Human Machine Interaction",
+        "JavaScript",
+        "Math Sprint Game",
+        "Mental Math",
+        "Responsive UI",
+        "University Of Mumbai",
+        "University of Mumbai",
+        "Mumbai University",
+        "Navi Mumbai",
+        "India",
+        "B.E. Computer Engineering",
+        "Semester VIII",
+        "Amey Thakur",
+        "amey",
+        "ameythakur",
+        "amey-thakur",
+        "ameyarc",
+        "Mega Satish",
+        "megasatish"
+    ],
+    "url": "https://amey-thakur.github.io/MATH-SPRINT-GAME/"
 }

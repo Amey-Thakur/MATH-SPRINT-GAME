@@ -11,3 +11,7 @@ title: "MATH-SPRINT-GAME"
 version: 1.0.0
 date-released: 2022-02-17
 url: "https://github.com/Amey-Thakur/MATH-SPRINT-GAME"
+identifiers:
+  - type: other
+    value: "2022-02-17"
+    description: "Date this repository was created on GitHub."

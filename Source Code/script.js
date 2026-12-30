@@ -333,6 +333,8 @@ let rightCount = 0;
 let wrongCount = 0;
 
 function select(guessedTrue) {
+    // Ignore extra clicks before the timer processes the final answer.
+    if (currentEquationIndex >= equationsArray.length) return;
     // Sound Effect Logic & Visual Feedback
     const currentEquation = equationsArray[currentEquationIndex];
     if (currentEquation) {
